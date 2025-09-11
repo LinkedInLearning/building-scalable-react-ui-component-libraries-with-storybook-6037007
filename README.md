@@ -1,7 +1,14 @@
-# COURSENAME
-This is the repository for the LinkedIn Learning course `course-name`. The full course is available from [LinkedIn Learning][lil-course-url].
+# Building Scalable React UI Component Libraries with Storybook
+This is the repository for the LinkedIn Learning course `Building Scalable React UI Component Libraries with Storybook`. The full course is available from [LinkedIn Learning][lil-course-url].
 
 ![course-name-alt-text][lil-thumbnail-url] 
+
+## Course Description
+
+<p>In this course, Ifeoma Nwosu, a front-end software engineer, guides you through the principles of building scalable, reusable UI component libraries with React and Storybook. </p>
+<p>Learn how to design and implement components that are efficient, consistent, and easy to maintain. Along the way, discover how React and Storybook work together to help you document and visually test your components with confidence. </p>
+<p>Plus, dive into the fundamentals of component-driven development, so you can create libraries that streamline workflows, enhance collaboration, and deliver dynamic, responsive, and accessible user interfaces. </p>
+<p>This course helps you hone the skills to build component libraries that your whole team will love to use.</p>
 
 _See the readme file in the main branch for updated instructions and information._
 ## Instructions
@@ -22,15 +29,15 @@ To resolve this issue:
     Add changes to git using this command: git add .
 	Commit changes using this command: git commit -m "some message"
 
-## Installing
-1. To use these exercise files, you must have the following installed:
-	- [list of requirements for course]
-2. Clone this repository into your local machine using the terminal (Mac), CMD (Windows), or a GUI tool like SourceTree.
-3. [Course-specific instructions]
+ ## Instructor
+
+Ifeoma Nwosu
+
+Software Engineer
 
 
 [0]: # (Replace these placeholder URLs with actual course URLs)
 
-[lil-course-url]: https://www.linkedin.com/learning/
-[lil-thumbnail-url]: http://
+[lil-course-url]: https://www.linkedin.com/learning/building-scalable-react-ui-component-libraries-with-storybook
+[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D4E0DAQEpFBHpKA4GVA/learning-public-crop_675_1200/B4EZkqVztYKcAY-/0/1757351984970?e=2147483647&v=beta&t=ORYZG0MxOdXEiaUFzv1foDXiX2G2QKYh58nRKRW4OQA
 
